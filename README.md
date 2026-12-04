@@ -16,7 +16,7 @@ Abra `http://localhost:8000` no navegador. Para instalar como PWA no Android, pu
 
 Este repositório entrega uma PWA, não um APK/AAB. Para distribuir pela Play Store, publique primeiro a PWA em HTTPS e empacote o domínio em um Trusted Web Activity (TWA), por exemplo com Bubblewrap. O empacotamento precisa do domínio definitivo, identificador Android do pacote e certificado de assinatura para gerar a associação `assetlinks.json`. Depois, gere e assine o Android App Bundle (AAB) e configure a ficha, classificação indicativa e declarações exigidas no Play Console.
 
-Antes do envio, substitua na `privacy.html` o nome/empresa e e-mail de contato do responsável. Publique essa política em URL pública e informe o mesmo endereço na Play Console. A declaração de segurança de dados deve refletir a versão efetivamente distribuída e os serviços usados pelo domínio/TWA.
+Antes do envio, publique a `privacy.html` em URL pública e informe esse mesmo endereço na Play Console. Os dados de contato do responsável já estão preenchidos no arquivo. A declaração de segurança de dados deve refletir a versão efetivamente distribuída e os serviços usados pelo domínio/TWA.
 
 ## Cobertura e fontes
 
@@ -31,4 +31,4 @@ Antes do envio, substitua na `privacy.html` o nome/empresa e e-mail de contato d
 - `archive-data.js`: arquivo anual das seleções masculinas e seus links de fonte.
 - `manifest.webmanifest`, `icon.svg`, `icon-192.png`, `icon-512.png`: metadados e ícones da PWA.
 - `sw.js`: cache offline da versão estática.
-- `privacy.html`: política de privacidade, ainda com campos de responsável e contato a preencher.
+- `privacy.html`: política de privacidade, com os dados de contato do responsável preenchidos.
